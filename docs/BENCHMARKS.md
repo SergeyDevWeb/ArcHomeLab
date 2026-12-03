@@ -17,7 +17,13 @@ The Qwen results are medians of two measured runs with 64 generated tokens. The 
 
 ## Qwen3.8 27B Q4_K_M on SYCL
 
-This is the regular-use 27B checkpoint in the ArcHomeLab catalog (`qwen38-27b-q4m`). HomeLab's saved launch configuration records a context window of **117,760 tokens** and a **q8_0 KV cache** on B60. The archive has no structured throughput report for this checkpoint, so there is no 27B speed row in the table above.
+Measured on B60 with a 122,880-token configured window and q8_0 KV cache. Each row is the median of two runs with 64 generated tokens. Prefill varied between repeats at 1K and 4K. [Per-run timings](qwen27b-q4-benchmark.json).
+
+| Prompt tokens | Prefill, tok/s | Decode, tok/s |
+| ---: | ---: | ---: |
+| 1024 | 341.43 | 19.57 |
+| 4096 | 547.76 | 19.22 |
+| 16384 | 732.50 | 18.41 |
 
 ## Qwen3.8 27B Q5_K_M on SYCL
 
