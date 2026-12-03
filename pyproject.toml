@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools==84.2.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ArcHomeLab"
+version = "0.1.0a0"
+description = "Local model manager for Intel Arc Pro B60 home servers"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "Apache-2.0"
+license-files = ["LICENSE", "LICENSES/*"]
+dynamic = ["dependencies"]
+
+[project.scripts]
+arclab = "arclab.models:cli"
+
+[tool.setuptools]
+packages = ["arclab"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}

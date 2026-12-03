@@ -1,0 +1,138 @@
+[
+  {
+    "context_tokens": 32768,
+    "memory_bytes": {
+      "boot_vram": 19753033728,
+      "boot_ram": 9663672320,
+      "request_vram": 19756830720,
+      "request_ram": 9661583360,
+      "host_avail_min": 11520139264,
+      "cgroup_peak": 9663676416
+    },
+    "runs": [
+      {
+        "target": 31129,
+        "usage": {
+          "prompt_tokens": 31111,
+          "completion_tokens": 175,
+          "total_tokens": 31286,
+          "completion_tokens_details": {
+            "reasoning_tokens": 161,
+            "answer_tokens": 7
+          }
+        },
+        "timings": {
+          "prompt_n": 31111,
+          "prompt_ms": 58647.428,
+          "predicted_n": 175,
+          "predicted_ms": 4636.612999999999,
+          "predicted_per_second": 37.527393379607055,
+          "wall_ms": 63286.74532699915
+        },
+        "success": true
+      }
+    ]
+  },
+  {
+    "context_tokens": 65536,
+    "memory_bytes": {
+      "boot_vram": 20836216832,
+      "boot_ram": 9663545344,
+      "request_vram": 20840017920,
+      "request_ram": 9631404032,
+      "host_avail_min": 11388522496,
+      "cgroup_peak": 9663676416
+    },
+    "runs": [
+      {
+        "target": 62259,
+        "usage": {
+          "prompt_tokens": 62247,
+          "completion_tokens": 192,
+          "total_tokens": 62439,
+          "completion_tokens_details": {
+            "reasoning_tokens": 190,
+            "answer_tokens": 0
+          }
+        },
+        "timings": {
+          "prompt_n": 62247,
+          "prompt_ms": 125878.27,
+          "predicted_n": 192,
+          "predicted_ms": 6831.479,
+          "predicted_per_second": 27.95880657760933,
+          "wall_ms": 132715.2527039998
+        },
+        "success": false
+      }
+    ]
+  },
+  {
+    "context_tokens": 131072,
+    "memory_bytes": {
+      "boot_vram": 23002570752,
+      "boot_ram": 9663488000,
+      "request_vram": 23006380032,
+      "request_ram": 9663156224,
+      "host_avail_min": 11494236160,
+      "cgroup_peak": 9663676416
+    },
+    "runs": [
+      {
+        "target": 124518,
+        "usage": {
+          "prompt_tokens": 124491,
+          "completion_tokens": 153,
+          "total_tokens": 124644,
+          "completion_tokens_details": {
+            "reasoning_tokens": 139,
+            "answer_tokens": 7
+          }
+        },
+        "timings": {
+          "prompt_n": 124491,
+          "prompt_ms": 286279.14900000003,
+          "predicted_n": 153,
+          "predicted_ms": 8300.585,
+          "predicted_per_second": 18.31196234964162,
+          "wall_ms": 294590.052218
+        },
+        "success": true
+      }
+    ]
+  },
+  {
+    "context_tokens": 65536,
+    "memory_bytes": {
+      "boot_vram": 20836212736,
+      "boot_ram": 9663651840,
+      "request_vram": 20840013824,
+      "request_ram": 9631272960,
+      "host_avail_min": 11450482688,
+      "cgroup_peak": 9663676416
+    },
+    "runs": [
+      {
+        "target": 62259,
+        "usage": {
+          "prompt_tokens": 62247,
+          "completion_tokens": 438,
+          "total_tokens": 62685,
+          "completion_tokens_details": {
+            "reasoning_tokens": 424,
+            "answer_tokens": 7
+          }
+        },
+        "timings": {
+          "prompt_n": 62247,
+          "prompt_ms": 125860.481,
+          "predicted_n": 438,
+          "predicted_ms": 15691.299,
+          "predicted_per_second": 27.849829386336975,
+          "wall_ms": 141556.77672599995
+        },
+        "success": true
+      }
+    ]
+  }
+]

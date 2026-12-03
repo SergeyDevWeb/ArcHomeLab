@@ -1,0 +1,270 @@
+[
+  {
+    "capacity": 92160,
+    "contexts": [
+      1024,
+      4096,
+      16384
+    ],
+    "repeats": 2,
+    "output_tokens": 64,
+    "created": "2026-11-23T16:46:33.869174+00:00",
+    "method": "raw token prompts; cache_prompt=false; ignore_eos=true; temperature=0; warmup excluded",
+    "summary": [
+      {
+        "prompt_tokens": 1024,
+        "median_generation_tps": 73.17883835264686,
+        "median_prompt_tps": 1357.4241117278416
+      },
+      {
+        "prompt_tokens": 4096,
+        "median_generation_tps": 72.20762563454468,
+        "median_prompt_tps": 2159.1972679452583
+      },
+      {
+        "prompt_tokens": 16384,
+        "median_generation_tps": 47.103399868022066,
+        "median_prompt_tps": 1410.3131157130497
+      }
+    ],
+    "complete": true,
+    "model": "Qwen3-Coder 30B-A3B Q4_K_M",
+    "environment": {},
+    "runs": [
+      {
+        "requested_prompt_tokens": 1024,
+        "repeat": 1,
+        "wall_seconds": 3.1021179429999393,
+        "prompt_n": 1024,
+        "prompt_ms": 2122.618,
+        "prompt_per_second": 482.4231208818544,
+        "predicted_n": 64,
+        "predicted_ms": 975.875,
+        "predicted_per_second": 64.55744844370437
+      },
+      {
+        "requested_prompt_tokens": 1024,
+        "repeat": 2,
+        "wall_seconds": 1.2302677079999285,
+        "prompt_n": 1024,
+        "prompt_ms": 458.694,
+        "prompt_per_second": 2232.425102573829,
+        "predicted_n": 64,
+        "predicted_ms": 770.169,
+        "predicted_per_second": 81.80022826158934
+      },
+      {
+        "requested_prompt_tokens": 4096,
+        "repeat": 1,
+        "wall_seconds": 2.7995885759999055,
+        "prompt_n": 4096,
+        "prompt_ms": 1921.652,
+        "prompt_per_second": 2131.499355762646,
+        "predicted_n": 64,
+        "predicted_ms": 869.695,
+        "predicted_per_second": 72.43918845112367
+      },
+      {
+        "requested_prompt_tokens": 4096,
+        "repeat": 2,
+        "wall_seconds": 2.750732572000061,
+        "prompt_n": 4096,
+        "prompt_ms": 1872.9750000000001,
+        "prompt_per_second": 2186.8951801278713,
+        "predicted_n": 64,
+        "predicted_ms": 875.291,
+        "predicted_per_second": 71.97606281796568
+      },
+      {
+        "requested_prompt_tokens": 16384,
+        "repeat": 1,
+        "wall_seconds": 13.043558221000012,
+        "prompt_n": 16384,
+        "prompt_ms": 11704.159,
+        "prompt_per_second": 1399.8442775768854,
+        "predicted_n": 64,
+        "predicted_ms": 1332.537,
+        "predicted_per_second": 47.278236927004656
+      },
+      {
+        "requested_prompt_tokens": 16384,
+        "repeat": 2,
+        "wall_seconds": 12.881217364000008,
+        "prompt_n": 16384,
+        "prompt_ms": 11531.678,
+        "prompt_per_second": 1420.7819538492142,
+        "predicted_n": 64,
+        "predicted_ms": 1342.4660000000001,
+        "predicted_per_second": 46.92856280903948
+      }
+    ]
+  },
+  {
+    "capacity": 65536,
+    "contexts": [
+      1024,
+      4096,
+      16384,
+      32768
+    ],
+    "repeats": 3,
+    "output_tokens": 256,
+    "created": "2026-12-02T13:04:48.706073+00:00",
+    "method": "raw token prompts; cache_prompt=false; ignore_eos=true; temperature=0; warmup excluded",
+    "model": "GLM-4.7-Flash-Q4_K_M.gguf",
+    "environment": {
+      "backend": "llama.cpp / SYCL",
+      "gpu": "Intel Arc Pro B60",
+      "llama_version": "b12602-418fe97b5",
+      "peak_vram_bytes": null,
+      "image": "sha256:82487673c8b07050643802782fd31ffd3c417fd5de15ecba5c76064d0b6b280b",
+      "quantization": "Q4_K_M",
+      "repository": "unsloth/GLM-4.7-Flash-GGUF",
+      "revision": "0d32489ecb9db6d2a4fc93bd27ef01519f95474d"
+    },
+    "runs": [
+      {
+        "requested_prompt_tokens": 1024,
+        "repeat": 1,
+        "wall_seconds": 9.278494898000645,
+        "prompt_n": 1024,
+        "prompt_ms": 1862.906,
+        "prompt_per_second": 549.6788351103062,
+        "predicted_n": 256,
+        "predicted_ms": 7412.486,
+        "predicted_per_second": 34.40141404651557
+      },
+      {
+        "requested_prompt_tokens": 1024,
+        "repeat": 2,
+        "wall_seconds": 8.6798187280001,
+        "prompt_n": 1024,
+        "prompt_ms": 1255.828,
+        "prompt_per_second": 815.3982870265673,
+        "predicted_n": 256,
+        "predicted_ms": 7422.67,
+        "predicted_per_second": 34.35421485799584
+      },
+      {
+        "requested_prompt_tokens": 1024,
+        "repeat": 3,
+        "wall_seconds": 8.693866532998072,
+        "prompt_n": 1024,
+        "prompt_ms": 1256.356,
+        "prompt_per_second": 815.0556052583822,
+        "predicted_n": 256,
+        "predicted_ms": 7436.06,
+        "predicted_per_second": 34.29235374647327
+      },
+      {
+        "requested_prompt_tokens": 4096,
+        "repeat": 1,
+        "wall_seconds": 19.56394897700011,
+        "prompt_n": 4096,
+        "prompt_ms": 10044.179,
+        "prompt_per_second": 407.79838750384675,
+        "predicted_n": 256,
+        "predicted_ms": 9517.127,
+        "predicted_per_second": 26.79380027186776
+      },
+      {
+        "requested_prompt_tokens": 4096,
+        "repeat": 2,
+        "wall_seconds": 19.5765863839988,
+        "prompt_n": 4096,
+        "prompt_ms": 10046.081,
+        "prompt_per_second": 407.7211800303024,
+        "predicted_n": 256,
+        "predicted_ms": 9527.784,
+        "predicted_per_second": 26.76383091808127
+      },
+      {
+        "requested_prompt_tokens": 4096,
+        "repeat": 3,
+        "wall_seconds": 19.575685026997235,
+        "prompt_n": 4096,
+        "prompt_ms": 10044.339,
+        "prompt_per_second": 407.79189153213565,
+        "predicted_n": 256,
+        "predicted_ms": 9528.558,
+        "predicted_per_second": 26.76165690548349
+      },
+      {
+        "requested_prompt_tokens": 16384,
+        "repeat": 1,
+        "wall_seconds": 141.46792273299798,
+        "prompt_n": 16384,
+        "prompt_ms": 122475.80900000001,
+        "prompt_per_second": 133.77335601024689,
+        "predicted_n": 256,
+        "predicted_ms": 18985.582000000002,
+        "predicted_per_second": 13.43124482567877
+      },
+      {
+        "requested_prompt_tokens": 16384,
+        "repeat": 2,
+        "wall_seconds": 141.5168876200005,
+        "prompt_n": 16384,
+        "prompt_ms": 122473.922,
+        "prompt_per_second": 133.7754171047123,
+        "predicted_n": 256,
+        "predicted_ms": 19036.136,
+        "predicted_per_second": 13.395575656740423
+      },
+      {
+        "requested_prompt_tokens": 16384,
+        "repeat": 3,
+        "wall_seconds": 141.53323312299835,
+        "prompt_n": 16384,
+        "prompt_ms": 122490.054,
+        "prompt_per_second": 133.75779881687373,
+        "predicted_n": 256,
+        "predicted_ms": 19036.492000000002,
+        "predicted_per_second": 13.395325147091175
+      }
+    ]
+  },
+  {
+    "capacity": 4096,
+    "contexts": [
+      128
+    ],
+    "repeats": 1,
+    "output_tokens": 16,
+    "created": "2026-12-03T04:42:46.485562+00:00",
+    "method": "raw token prompts; cache_prompt=false; ignore_eos=true; temperature=0; warmup excluded",
+    "summary": [
+      {
+        "prompt_tokens": 128,
+        "median_generation_tps": 16.0403275221009,
+        "median_prompt_tps": 47.90594864632011
+      }
+    ],
+    "complete": true,
+    "model": "Inkling-2-Mini-UD-IQ4_XS.gguf",
+    "environment": {
+      "backend": "llama.cpp / SYCL",
+      "gpu": "Intel Arc Pro B60",
+      "llama_version": "b12774-171527522",
+      "peak_vram_bytes": 16033431552,
+      "image": "sha256:c752f6e8d5301a3181f71b3d04e7abd7e6ef177b6936fc7b841967d03107074b",
+      "quantization": "UD-IQ4_XS",
+      "repository": "unsloth/Inkling-2-Mini-GGUF",
+      "revision": "8078d149286eec7193795413b9e0643da6d11fa1",
+      "vram_sampling": "driver total used; sampled every 0.5s; includes other processes"
+    },
+    "runs": [
+      {
+        "requested_prompt_tokens": 128,
+        "repeat": 1,
+        "wall_seconds": 3.607958814000085,
+        "prompt_n": 128,
+        "prompt_ms": 2671.902,
+        "prompt_per_second": 47.90594864632011,
+        "predicted_n": 16,
+        "predicted_ms": 935.143,
+        "predicted_per_second": 16.0403275221009
+      }
+    ]
+  }
+]
