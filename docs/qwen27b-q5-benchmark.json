@@ -1,0 +1,130 @@
+{
+  "capacity": 122880,
+  "contexts": [
+    1024,
+    4096,
+    16384
+  ],
+  "repeats": 2,
+  "output_tokens": 64,
+  "created": "2026-12-03T07:58:19.763404+00:00",
+  "runs": [
+    {
+      "requested_prompt_tokens": 1024,
+      "repeat": 1,
+      "wall_seconds": 41.01245125400055,
+      "cache_n": 0,
+      "prompt_n": 1024,
+      "prompt_ms": 37553.117,
+      "prompt_per_token_ms": 36.6729658203125,
+      "prompt_per_second": 27.26804275661059,
+      "predicted_n": 64,
+      "predicted_ms": 3374.409,
+      "predicted_per_token_ms": 53.56204761904762,
+      "predicted_per_second": 18.66993597990048
+    },
+    {
+      "requested_prompt_tokens": 1024,
+      "repeat": 2,
+      "wall_seconds": 5.006522310999571,
+      "cache_n": 0,
+      "prompt_n": 1024,
+      "prompt_ms": 1623.835,
+      "prompt_per_token_ms": 1.5857763671875,
+      "prompt_per_second": 630.6059421061868,
+      "predicted_n": 64,
+      "predicted_ms": 3374.847,
+      "predicted_per_token_ms": 53.569,
+      "predicted_per_second": 18.6675129272527
+    },
+    {
+      "requested_prompt_tokens": 4096,
+      "repeat": 1,
+      "wall_seconds": 15.530347480998898,
+      "cache_n": 0,
+      "prompt_n": 4096,
+      "prompt_ms": 12093.791000000001,
+      "prompt_per_token_ms": 2.9525856933593753,
+      "prompt_per_second": 338.6861902938458,
+      "predicted_n": 64,
+      "predicted_ms": 3434.006,
+      "predicted_per_token_ms": 54.50803174603174,
+      "predicted_per_second": 18.34592018767585
+    },
+    {
+      "requested_prompt_tokens": 4096,
+      "repeat": 2,
+      "wall_seconds": 9.140399005998916,
+      "cache_n": 0,
+      "prompt_n": 4096,
+      "prompt_ms": 5705.8910000000005,
+      "prompt_per_token_ms": 1.3930397949218751,
+      "prompt_per_second": 717.8545822203753,
+      "predicted_n": 64,
+      "predicted_ms": 3432.093,
+      "predicted_per_token_ms": 54.477666666666664,
+      "predicted_per_second": 18.35614594359768
+    },
+    {
+      "requested_prompt_tokens": 16384,
+      "repeat": 1,
+      "wall_seconds": 26.90746503000082,
+      "cache_n": 0,
+      "prompt_n": 16384,
+      "prompt_ms": 23321.985,
+      "prompt_per_token_ms": 1.4234609985351563,
+      "prompt_per_second": 702.5131008359708,
+      "predicted_n": 64,
+      "predicted_ms": 3578.893,
+      "predicted_per_token_ms": 56.8078253968254,
+      "predicted_per_second": 17.603208589918726
+    },
+    {
+      "requested_prompt_tokens": 16384,
+      "repeat": 2,
+      "wall_seconds": 26.913361248,
+      "cache_n": 0,
+      "prompt_n": 16384,
+      "prompt_ms": 23327.715,
+      "prompt_per_token_ms": 1.4238107299804688,
+      "prompt_per_second": 702.3405421405397,
+      "predicted_n": 64,
+      "predicted_ms": 3579.011,
+      "predicted_per_token_ms": 56.80969841269841,
+      "predicted_per_second": 17.602628212095464
+    }
+  ],
+  "method": "raw token prompts; cache_prompt=false; ignore_eos=true; temperature=0; warmup excluded",
+  "display_name": "Qwen3.8 27B Q5_K_M",
+  "environment": {
+    "backend": "llama.cpp · Intel SYCL",
+    "gpu": "Intel Arc Pro B60",
+    "llama_version": "b12774-171527522",
+    "peak_vram_bytes": 24574042112,
+    "image": "sha256:c752f6e8d5301a3181f71b3d04e7abd7e6ef177b6936fc7b841967d03107074b",
+    "quantization": "Q5_K_M",
+    "repository": "unsloth/Qwen3.8-27B-GGUF",
+    "revision": "4af51b3542f775b0a8e4b310bfb3f17e01c306c9",
+    "filename": "Qwen3.8-27B-UD-Q5_K_M.gguf",
+    "vram_sampling": "driver total used; sampled every 0.5s; includes other processes"
+  },
+  "summary": [
+    {
+      "prompt_tokens": 1024,
+      "median_generation_tps": 18.66872445357659,
+      "median_prompt_tps": 328.9369924313987
+    },
+    {
+      "prompt_tokens": 4096,
+      "median_generation_tps": 18.351033065636766,
+      "median_prompt_tps": 528.2703862571105
+    },
+    {
+      "prompt_tokens": 16384,
+      "median_generation_tps": 17.602918401007095,
+      "median_prompt_tps": 702.4268214882552
+    }
+  ],
+  "complete": true,
+  "cache": "q8_0"
+}

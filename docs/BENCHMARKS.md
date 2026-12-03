@@ -15,6 +15,20 @@ These are archived measurements on a single Intel Arc Pro B60, collected on 23 N
 
 The Qwen results are medians of two measured runs with 64 generated tokens. The old Qwen report did not record an exact image or engine build. The Inkling SYCL row is a single run. Both used raw token prompts, prompt caching disabled and warm-up excluded. The [sanitized records](benchmark-data.json) retain per-run timings and include an incomplete GLM-4.7-Flash session from 2 December. No matched Vulkan measurement is available in these records.
 
+## Qwen3.8 27B Q4_K_M on SYCL
+
+This is the regular-use 27B checkpoint in the ArcHomeLab catalog (`qwen38-27b-q4m`). HomeLab's saved launch configuration records a context window of **117,760 tokens** and a **q8_0 KV cache** on B60. The archive has no structured throughput report for this checkpoint, so there is no 27B speed row in the table above.
+
+## Qwen3.8 27B Q5_K_M on SYCL
+
+Measured on B60 with a 122,880-token configured window and q8_0 KV cache. Each row is the median of two runs with 64 generated tokens. Prefill varied between repeats at 1K and 4K. [Per-run timings](qwen27b-q5-benchmark.json).
+
+| Prompt tokens | Prefill, tok/s | Decode, tok/s |
+| ---: | ---: | ---: |
+| 1024 | 328.94 | 18.67 |
+| 4096 | 528.27 | 18.35 |
+| 16384 | 702.43 | 17.60 |
+
 ## TensorFold context and retrieval
 
 Inkling 2 Mini UD-Q4_K_XL, mainline GGUF layout, adapted Level Zero runner. The test inserted three distributed markers in a synthetic long prompt and checked the response for all three markers.
